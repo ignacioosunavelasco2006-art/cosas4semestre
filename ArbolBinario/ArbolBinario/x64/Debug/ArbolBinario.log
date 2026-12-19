@@ -1,0 +1,15 @@
+﻿  Arbol.cpp
+  ArbolBinario.cpp
+C:\Users\DELL\Downloads\tareas u\ArbolBinario\ArbolBinario\Arbol.h(146,19): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "ArbolBinario.cpp")
+      C:\Users\DELL\Downloads\tareas u\ArbolBinario\ArbolBinario\Arbol.h(146,19):
+      el contexto de creación de instancias de la plantilla (el más antiguo primero) es
+          C:\Users\DELL\Downloads\tareas u\ArbolBinario\ArbolBinario\ArbolBinario.cpp(26,13):
+          Vea la referencia a la creación de una instancia de clase plantilla "Arbol<int>" que se está compilando
+          C:\Users\DELL\Downloads\tareas u\ArbolBinario\ArbolBinario\Arbol.h(139,2):
+          al compilar la función del miembro clase plantilla "void Arbol<int>::recorrerNiveles(void)"
+              C:\Users\DELL\Downloads\tareas u\ArbolBinario\ArbolBinario\ArbolBinario.cpp(49,34):
+              vea la primera referencia a “Arbol<int>::recorrerNiveles” en “opcionesMneu”
+  
+  Generando código...
+  ArbolBinario.vcxproj -> C:\Users\DELL\Downloads\tareas u\ArbolBinario\x64\Debug\ArbolBinario.exe

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ArbolBinario/ArbolBinario.vcxproj" Id="1006eabf-2b8a-4355-94b0-5b6610791452" />
+</Solution>

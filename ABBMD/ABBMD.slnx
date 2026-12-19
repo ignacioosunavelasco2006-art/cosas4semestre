@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ABBMD/ABBMD.vcxproj" Id="6e44e84d-c78a-41d8-9b3a-a8f73e0f5e46" />
+</Solution>

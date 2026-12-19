@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MInCut/MInCut.vcxproj" Id="c1e1835e-f5a7-4fa6-8ae8-886d23d8db78" />
+</Solution>

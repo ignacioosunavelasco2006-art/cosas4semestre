@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GRAFOS/GRAFOS.vcxproj" Id="c173342e-56a8-4fc4-ace7-d0254d4e416a" />
+</Solution>
